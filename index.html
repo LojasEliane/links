@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lojas Eliane Links</title>
-<meta name="description" content="Cartão Lojas Eliane, grupo de achadinhos, Natal e WhatsApp das 5 lojas.">
+<meta name="description" content="Cartão Lojas Eliane, site, grupo de achadinhos e WhatsApp das 5 lojas.">
 <meta property="og:title" content="Lojas Eliane">
 <meta property="og:description" content="Cartão, achadinhos e WhatsApp das 5 lojas.">
 <style>
@@ -73,12 +73,6 @@ h3{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut
     <div class="arrow">›</div>
   </a>
 
-  <a class="btn" id="natal" href="#" data-track="natal">
-    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div>
-    <div><b>Presentes de Natal</b><span>A gente ajuda a escolher pelo WhatsApp</span></div>
-    <div class="arrow">›</div>
-  </a>
-
   <h3>Compre pelo WhatsApp da sua loja</h3>
   <div class="cities" id="cities"></div>
 
@@ -94,7 +88,6 @@ h3{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut
 /* ===== EDITE AQUI ===== */
 const WHATS_CENTRAL = "5543991208012";
 const FRASE_CARTAO  = "Olá! Quero fazer meu Cartão Lojas Eliane.";
-const FRASE_NATAL   = "Olá! Quero ajuda pra escolher um presente de Natal.";
 const GROUP_LINK    = "https://chat.whatsapp.com/Gify3HuVdiK7DXkr4fCwXj"; // cole aqui o link do grupo de achadinhos (https://chat.whatsapp.com/...)
 const FIM_PROMO     = new Date("2026-12-20T18:00:00-03:00");
 // Métricas (grátis). Preencha um ou os dois:
@@ -123,7 +116,6 @@ document.addEventListener("click",e=>{
 /* ------------------ */
 const wa=(n,t)=>"https://wa.me/"+n+(t?"?text="+encodeURIComponent(t):"");
 document.getElementById("cartao").href=wa(WHATS_CENTRAL,FRASE_CARTAO);
-document.getElementById("natal").href=wa(WHATS_CENTRAL,FRASE_NATAL);
 if(new Date()>FIM_PROMO){
   document.getElementById("cartaoK").textContent="Cartão Lojas Eliane";
   document.getElementById("cartaoT").textContent="Seu cartão pra comprar nas 5 lojas";
