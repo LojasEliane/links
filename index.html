@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lojas Eliane Links</title>
-<meta name="description" content="Cartão Lojas Eliane, grupo de achadinhos, Natal e WhatsApp das 5 lojas.">
+<meta name="description" content="Cartão Lojas Eliane, site, grupo de achadinhos e WhatsApp das 5 lojas.">
 <meta property="og:title" content="Lojas Eliane">
 <meta property="og:description" content="Cartão, achadinhos e WhatsApp das 5 lojas.">
 <style>
@@ -61,15 +61,15 @@ h3{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut
     <div class="cta">Quero meu cartão</div>
   </a>
 
-  <a class="btn" id="achadinhos" href="#" data-track="achadinhos">
-    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
-    <div><b>Grupo de Achadinhos</b><span>Ofertas relâmpago no WhatsApp, grátis</span></div>
+  <a class="btn" id="site" href="https://lojaseliane.com.br/?utm_source=instagram&utm_medium=bio" data-track="site">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div>
+    <div><b>Nosso site</b><span>Veja os produtos em lojaseliane.com.br</span></div>
     <div class="arrow">›</div>
   </a>
 
-  <a class="btn" id="natal" href="#" data-track="natal">
-    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div>
-    <div><b>Presentes de Natal</b><span>A gente ajuda a escolher pelo WhatsApp</span></div>
+  <a class="btn" id="achadinhos" href="#" data-track="achadinhos">
+    <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
+    <div><b>Grupo de Achadinhos</b><span>Ofertas relâmpago no WhatsApp, grátis</span></div>
     <div class="arrow">›</div>
   </a>
 
@@ -88,7 +88,6 @@ h3{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut
 /* ===== EDITE AQUI ===== */
 const WHATS_CENTRAL = "5543991208012";
 const FRASE_CARTAO  = "Olá! Quero fazer meu Cartão Lojas Eliane.";
-const FRASE_NATAL   = "Olá! Quero ajuda pra escolher um presente de Natal.";
 const GROUP_LINK    = "https://chat.whatsapp.com/Gify3HuVdiK7DXkr4fCwXj"; // cole aqui o link do grupo de achadinhos (https://chat.whatsapp.com/...)
 const FIM_PROMO     = new Date("2026-12-20T18:00:00-03:00");
 // Métricas (grátis). Preencha um ou os dois:
@@ -117,7 +116,6 @@ document.addEventListener("click",e=>{
 /* ------------------ */
 const wa=(n,t)=>"https://wa.me/"+n+(t?"?text="+encodeURIComponent(t):"");
 document.getElementById("cartao").href=wa(WHATS_CENTRAL,FRASE_CARTAO);
-document.getElementById("natal").href=wa(WHATS_CENTRAL,FRASE_NATAL);
 if(new Date()>FIM_PROMO){
   document.getElementById("cartaoK").textContent="Cartão Lojas Eliane";
   document.getElementById("cartaoT").textContent="Seu cartão pra comprar nas 5 lojas";
